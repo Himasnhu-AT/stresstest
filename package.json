@@ -1,0 +1,30 @@
+{
+  "name": "stresstest",
+  "version": "0.0.1",
+  "description": "server stress testing package. Just provide a config file, it'll perform all the stress testing of server and give an intutive report of it.",
+  "main": "dist/",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/index.js",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/himasnhu-at/stresstest.git"
+  },
+  "keywords": [
+    "server",
+    "stresstest",
+    "load",
+    "test"
+  ],
+  "author": "himanshu",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/himasnhu-at/stresstest/issues"
+  },
+  "homepage": "https://github.com/himasnhu-at/stresstest#readme",
+  "dependencies": {
+    "axios": "^1.6.8"
+  }
+}

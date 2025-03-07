@@ -25,6 +25,6 @@
   },
   "homepage": "https://github.com/himasnhu-at/stresstest#readme",
   "dependencies": {
-    "axios": "^1.6.8"
+    "axios": "^1.8.2"
   }
 }
